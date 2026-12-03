@@ -1,0 +1,11 @@
+package com.example.springBootStarter;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class PaymentService {
+
+    void pay() {
+        System.out.println("payment done. - - -");
+    }
+}
